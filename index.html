@@ -4,7 +4,6 @@
         <meta charset="utf-8">
         <title>Wilfer Perdomo</title>
         <link rel="stylesheet" href="css/styles.css">
-        <script src="js/script.js"></script>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     </head>
     <body>
@@ -49,11 +48,14 @@
                         <p class="name">
                             Wilfer Camilo Perdomo Mulcue.
                         </p>
+                        <p class="birthdate">
+                            Fecha de nacimiento: 22/02/2001.
+                        </p>
                         <p class="who">
                             Estudiante de Ingeniería de Sistemas.
                         </p>
                         <p class="expectatives">
-                            Con interés en el desarrollo de software y la creación de soluciones prácticas. 
+                            Mis expectativas como profesionael es desarrollar buen software y crear soluciones prácticas. 
                             Me motiva aprender constantemente, enfrentar nuevos retos y aplicar mis conocimientos en proyectos reales. 
                             Busco seguir creciendo a nivel personal y profesional, aportando ideas y construyendo herramientas útiles.
                         </p>
@@ -180,7 +182,7 @@
                                         <p class="project-description">
                                             Proyecto de pagina web personal con estudios, proyectos y contactos.
                                         </p>
-                                        <a href="https://github.com/DayanapOrtilla/Proyecto-Piedra-azul" target="_blank" rel="noopener noreferrer" class="btn-view">
+                                        <a href="https://github.com/c43my/personal-web-page" target="_blank" rel="noopener noreferrer" class="btn-view">
                                             Visitar sitio
                                         </a>
                                     </div>
@@ -190,18 +192,14 @@
                             <li class="section-card">
                                 <div class="project-container">
                                     <div class="project-info">
-                                        <h3 class="project-title">Página web personal</h3>
+                                        <h3 class="project-title">Estudio de Costos SISPI</h3>
                                         <p class="project-type">
-                                            Académico
+                                            Laboral
                                         </p>
                                         <p class="project-description">
-                                            Proyecto de pagina web personal con estudios, proyectos y contactos.
+                                            Participación en levantamiento de requerimientos para software de cálculo de costos integrales SISPI, bajo metodología ABC, costo por departamento y bottom-up.
                                         </p>
-                                        <a href="https://github.com/DayanapOrtilla/Proyecto-Piedra-azul" target="_blank" rel="noopener noreferrer" class="btn-view">
-                                            Visitar sitio
-                                        </a>
                                     </div>
-                                    <img src="src/images/github-logo.png" class="project-image">
                                 </div>
                             </li>
                         </ul>
@@ -227,7 +225,7 @@
                                     <i class="fa-brands fa-facebook"></i>
                                 </a>
                             </div>
-                            <form id="form-contact-us" class="section-card">
+                            <form id="form-contact-us" class="section-card" onsubmit="return validarFormulario()">
                                 <div class="mb-3">
                                     <label for="names" class="form-label">Nombres:</label>
                                     <input type="text" id="names" name="names" class="form-control" placeholder="Nombres">
@@ -285,14 +283,15 @@
                                 <div>
                                     <button type="submit" id="btnSend" class="btn-submit">Enviar</button>
                                 </div>
-                            <form>
+                            </form>
                         </div>
                     </div>
                 </div>
             </section>
         </main>
         <footer>
-            <p>2026 Copyright | c43my</p>
+            <p>© 2026 | c43my</p>
         </footer>
+        <script src="js/script.js"></script>
     </body>
 </html>

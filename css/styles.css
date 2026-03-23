@@ -117,7 +117,7 @@ ul {
     height: 100%;
 }
 .home-info {
-    gap: 60px;
+    gap: 40px;
 }
 .i-am {
     font-size: 32px;
@@ -131,6 +131,12 @@ ul {
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
+}
+.birthdate {
+    padding-top: 20px;
+    font-size: 16px;
+    font-weight: lighter;
+    opacity: 0.5;
 }
 .who {
     padding-top: 20px;
