@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <title>Wilfer Perdomo</title>
+        <link rel="stylesheet" href="css/styles.css">
+        <script src="js/script.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <h2>
+                    WP
+                </h2>
+            </div>
+            <nav class="navbar">
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="navbar-item" href>
+                            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#studies">Estudios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#hobbies">Pasatiempos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Proyectos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacts">Contactos</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="toggle">
+                    <button class="btn-toggle">☰</button>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section id="home" class="landing-page-container">
+                <div class="home-container">
+                    <div class="home-info">
+                        <h2 class="i-am">
+                            Hola, yo soy
+                        </h2>
+                        <p class="name">
+                            Wilfer Camilo Perdomo Mulcue.
+                        </p>
+                        <p class="who">
+                            Estudiante de Ingeniería de Sistemas.
+                        </p>
+                        <p class="expectatives">
+                            Con interés en el desarrollo de software y la creación de soluciones prácticas. 
+                            Me motiva aprender constantemente, enfrentar nuevos retos y aplicar mis conocimientos en proyectos reales. 
+                            Busco seguir creciendo a nivel personal y profesional, aportando ideas y construyendo herramientas útiles.
+                        </p>
+                    </div>
+                    <div class="profie-image">
+                        <img src="src/images/profile-image.png" class="profile-image">
+                    </div>
+                </div>
+            </section>
+            <section id="studies" class="landing-page-container">
+                <div class="studies-container">
+                    <div class="section-title">
+                        <h2 >Estudios: </h2>
+                        <hr>
+                    </div>
+                    <div class="section-body">
+                        <div class="section-card">
+                            <table>
+                                <thead>
+                                    <th>Nivel</th>
+                                    <th>Institución</th>
+                                    <th>Años</th>
+                                    <th>Ubicacion</th>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Pregrado</td>
+                                        <td>Universidad del Cauca</td>
+                                        <td>2019 - presente</td>
+                                        <td>Popayán, Cauca</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Media</td>
+                                        <td>Institución Educativa Juan Tama</td>
+                                        <td>2013 - 2018</td>
+                                        <td>Mosoco, Páez, Cauca</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Primaria</td>
+                                        <td>Institución Educativa Juan Tama</td>
+                                        <td>2007 - 2012</td>
+                                        <td>Mosoco, Páez, Cauca</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="hobbies" class="landing-page-container">
+                <div class="studies-container">
+                    <div class="section-title">
+                        <h2 >Pasatiempos: </h2>
+                        <hr>
+                    </div>
+                    <div class="section-body">
+                        <div class="carousel-container" onmouseenter="stopTimer()" onmouseleave="startTimer()">
+                            <div class="carousel-track">
+                                <!-- Imágenes con título y descripción -->
+                                <div class="section-card carousel-item">
+                                    <img src="src/images/carousel/soccer0.jpeg" alt="Fútbol" class="card-bg">
+                                    <div class="card-overlay">
+                                        <h3 class="card-title">Fútbol</h3>
+                                        <p class="card-description">Desde niño un apasionado por el fútbol y en mis tiempos libres trato de dedicarle el mayor tiempo posible, 
+                                            sea como jugador o espectador.</p>
+                                    </div>
+                                </div>
+                                <div class="section-card carousel-item">
+                                    <img src="src/images/carousel/programmer.jpg" alt="Fútbol" class="card-bg">
+                                    <div class="card-overlay">
+                                        <h3 class="card-title">Programación</h3>
+                                        <p class="card-description">Más que un deber, se ha convertido en un pasatiempo donde puedo explorar nuevas ideas y cada día aprender más.</p>
+                                    </div>
+                                </div>
+                                <div class="section-card carousel-item">
+                                    <img src="src/images/carousel/sunrise.jpeg" alt="Fútbol" class="card-bg">
+                                    <div class="card-overlay">
+                                        <h3 class="card-title">Fotografía</h3>
+                                        <p class="card-description">La fotografía es mi forma de capturar la calma de los paisajes y disfrutar lo simple, sin prisa y sin pretensiones, siempre existirá algo hermoso por descubrir.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Controles -->
+                            <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+                            <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="landing-page-container">
+                <div class="projects-container">
+                    <div class="section-title">
+                        <h2>Proyectos: </h2>
+                        <hr>
+                    </div>
+                    <div class="section-body">
+                        <ul class="project-list">
+                            <li class="section-card">
+                                <div class="project-container">
+                                    <div class="project-info">
+                                        <h3 class="project-title">Piedra Azul (Front-end)</h3>
+                                        <p class="project-type">
+                                            Académico
+                                        </p>
+                                        <p class="project-description">
+                                            Proyecto colaborativo entre estudiantes de Ingeniería de Software III, para facilitar la gestión de citas en un centro de atención de medicina alternativa.
+                                        </p>
+                                        <a href="https://github.com/DayanapOrtilla/Proyecto-Piedra-azul" target="_blank" rel="noopener noreferrer" class="btn-view">
+                                            Visitar sitio
+                                        </a>
+                                    </div>
+                                    <img src="src/images/github-logo.png" class="project-image">
+                                </div>
+                            </li>
+                            <li class="section-card">
+                                <div class="project-container">
+                                    <div class="project-info">
+                                        <h3 class="project-title">Página web personal (SPA)</h3>
+                                        <p class="project-type">
+                                            Académico
+                                        </p>
+                                        <p class="project-description">
+                                            Proyecto de pagina web personal con estudios, proyectos y contactos.
+                                        </p>
+                                        <a href="https://github.com/DayanapOrtilla/Proyecto-Piedra-azul" target="_blank" rel="noopener noreferrer" class="btn-view">
+                                            Visitar sitio
+                                        </a>
+                                    </div>
+                                    <img src="src/images/github-logo.png" class="project-image">
+                                </div>
+                            </li>
+                            <li class="section-card">
+                                <div class="project-container">
+                                    <div class="project-info">
+                                        <h3 class="project-title">Página web personal</h3>
+                                        <p class="project-type">
+                                            Académico
+                                        </p>
+                                        <p class="project-description">
+                                            Proyecto de pagina web personal con estudios, proyectos y contactos.
+                                        </p>
+                                        <a href="https://github.com/DayanapOrtilla/Proyecto-Piedra-azul" target="_blank" rel="noopener noreferrer" class="btn-view">
+                                            Visitar sitio
+                                        </a>
+                                    </div>
+                                    <img src="src/images/github-logo.png" class="project-image">
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section id="contacts" class="landing-page-container">
+                <div class="contacts-container">
+                    <div class="section-title">
+                        <h2 >Contacto: </h2>
+                        <hr>
+                    </div>
+                    <div class="section-body">
+                        <div class="contact-content">
+                            <div class="contacts">
+                                <a href="https://github.com/c43my" target="_blank" alt="GitHub" rel="noopener noreferrer" class="btn-red">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://github.com/c43my" target="_blank" alt="Linkedin" rel="noopener noreferrer" class="btn-red">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </a>
+                                <a href="https://github.com/c43my" target="_blank" alt="Facebook" rel="noopener noreferrer" class="btn-red">
+                                    <i class="fa-brands fa-facebook"></i>
+                                </a>
+                            </div>
+                            <form id="form-contact-us" class="section-card">
+                                <div class="mb-3">
+                                    <label for="names" class="form-label">Nombres:</label>
+                                    <input type="text" id="names" name="names" class="form-control" placeholder="Nombres">
+                                    <label class="text-danger" id="errorNames"></label><br>
+                                </div>    
+                                
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Correo Electrónico:</label>
+                                    <input type="email" id="email" name="correo-electronico" class="form-control" placeholder="correo@ejemplo.com">
+                                    <label class="text-danger" id="errorEmail"></label><br>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="telephone" class="form-label">Teléfono:</label>
+                                    <input type="tel" inputmode="numeric" pattern="[0-9]*" id="telephone" name="telephone" class="form-control" placeholder="Teléfono">
+                                    <label class="text-danger" id="errorTelephone"></label><br>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="reasonContact" class="form-label">Motivo de contacto:</label>
+                                    <select id="reasonContact" name="reasonContact" class="form-select">
+                                        <option value="" disabled selected>Seleccione un motivo...</option>
+                                        <option value="cons">Solicitar consultoría</option>
+                                        <option value="cong">Felicitaciones</option>
+                                        <option value="other">Otro</option>
+                                    </select>
+                                    <label class="text-danger" id="errorReasonContact"></label><br>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Mensaje:</label>
+                                    <input type="text" id="message" name="message" class="form-control" placeholder="Mensaje">
+                                    <label class="text-danger" id="errorMessage"></label><br>
+                                </div>
+
+                                <fieldset class="mb-3">
+                                    <legend class="form-label">Preferencia de contacto:</legend>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" id="prEmail" name="prContact" value="email">
+                                        <label class="form-check-label" for="prEmail">Correo</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" id="prTelephone" name="prContact" value="telephone">
+                                        <label class="form-check-label" for="telephone">Teléfono</label>
+                                    </div>
+                                    <label class="text-danger" id="errorPrContact"></label><br>
+                                </fieldset>
+
+                                <div class="mb-3">
+                                    <input class="form-checkbox" type="checkbox" id="terms" name="terms" value="accepted">
+                                    <label for="terms">Acepto los términos y condiciones</label><br>
+                                    <label class="text-danger" id="errorTerms"></label><br>
+
+                                </div>
+                                <div>
+                                    <button type="submit" id="btnSend" class="btn-submit">Enviar</button>
+                                </div>
+                            <form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>2026 Copyright | c43my</p>
+        </footer>
+    </body>
+</html>
